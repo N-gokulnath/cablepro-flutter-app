@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Financial Collection Report - CablePro</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#404fb5",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#14151e",
+                        "teal-accent": "#14b8a6",
+                        "success-green": "#07883f"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#121316] dark:text-gray-100">
+<div class="relative flex h-auto min-h-screen w-full max-w-[430px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-x-hidden shadow-2xl">
+<!-- TopAppBar -->
+<div class="sticky top-0 z-10 flex items-center bg-white dark:bg-gray-900 px-4 py-4 justify-between border-b border-gray-200 dark:border-gray-800">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#121316] dark:text-white cursor-pointer">arrow_back_ios</span>
+<h2 class="text-[#121316] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Collection Report</h2>
+</div>
+<div class="flex gap-4 items-center">
+<span class="material-symbols-outlined text-primary cursor-pointer" title="Export CSV">csv</span>
+<span class="material-symbols-outlined text-primary cursor-pointer" title="Download PDF">picture_as_pdf</span>
+</div>
+</div>
+<!-- Summary KPI Card -->
+<div class="p-4">
+<div class="flex flex-col gap-2 rounded-xl p-6 bg-white dark:bg-gray-800 shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex justify-between items-start">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium uppercase tracking-wider">Total Collection</p>
+<div class="flex items-center gap-1 bg-green-100 dark:bg-green-900/30 px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-success-green text-sm">trending_up</span>
+<p class="text-success-green text-xs font-bold leading-normal">+12.5%</p>
+</div>
+</div>
+<p class="text-success-green tracking-tight text-3xl font-extrabold leading-tight mt-1">₹1,85,400</p>
+<div class="mt-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-gray-400 text-sm">calendar_today</span>
+<p class="text-gray-400 text-xs font-medium uppercase tracking-wide">Oct 1 - Oct 31, 2023</p>
+</div>
+</div>
+</div>
+<!-- Trend Chart Section -->
+<div class="px-4 py-2">
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-5 shadow-sm">
+<div class="flex justify-between items-center">
+<p class="text-[#121316] dark:text-white text-base font-bold leading-normal">Collection Trend</p>
+<select class="text-xs bg-gray-50 dark:bg-gray-900 border-none rounded-lg font-medium text-primary">
+<option>Last 30 Days</option>
+<option>Last 7 Days</option>
+</select>
+</div>
+<div class="flex min-h-[160px] flex-col gap-4">
+<svg fill="none" height="120" preserveaspectratio="none" viewbox="0 0 400 120" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 100C20 90 40 40 60 45C80 50 100 80 120 75C140 70 160 20 180 25C200 30 220 95 240 90C260 85 280 15 300 10C320 5 340 50 360 45C380 40 400 20 400 20V120H0V100Z" fill="url(#trendGradient)"></path>
+<path d="M0 100C20 90 40 40 60 45C80 50 100 80 120 75C140 70 160 20 180 25C200 30 220 95 240 90C260 85 280 15 300 10C320 5 340 50 360 45C380 40 400 20 400 20" stroke="#404fb5" stroke-linecap="round" stroke-width="3"></path>
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="trendGradient" x1="200" x2="200" y1="0" y2="120">
+<stop stop-color="#404fb5" stop-opacity="0.2"></stop>
+<stop offset="1" stop-color="#404fb5" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+</svg>
+<div class="flex justify-between px-1">
+<p class="text-gray-400 text-[11px] font-bold uppercase tracking-wider">1 Oct</p>
+<p class="text-gray-400 text-[11px] font-bold uppercase tracking-wider">10 Oct</p>
+<p class="text-gray-400 text-[11px] font-bold uppercase tracking-wider">20 Oct</p>
+<p class="text-gray-400 text-[11px] font-bold uppercase tracking-wider">31 Oct</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Payment Method Section -->
+<div class="px-4 py-2">
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-5 shadow-sm">
+<p class="text-[#121316] dark:text-white text-base font-bold leading-normal">By Payment Method</p>
+<div class="flex items-center justify-between">
+<!-- Simple Pie Chart Representation -->
+<div class="relative size-32">
+<svg class="size-full" viewbox="0 0 36 36">
+<path class="text-primary/20" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="transparent" stroke="currentColor" stroke-dasharray="100, 100" stroke-width="4"></path>
+<path class="text-primary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="transparent" stroke="currentColor" stroke-dasharray="60, 100" stroke-width="4"></path>
+<path class="text-teal-accent" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="transparent" stroke="currentColor" stroke-dasharray="30, 100" stroke-dashoffset="-60" stroke-width="4"></path>
+<path class="text-gray-300" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="transparent" stroke="currentColor" stroke-dasharray="10, 100" stroke-dashoffset="-90" stroke-width="4"></path>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-xs font-bold text-gray-500 dark:text-gray-400">Total</span>
+<span class="text-sm font-bold text-[#121316] dark:text-white">100%</span>
+</div>
+</div>
+<!-- Legend -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<div class="size-3 rounded-full bg-primary"></div>
+<div>
+<p class="text-xs font-bold dark:text-white">UPI (60%)</p>
+<p class="text-[10px] text-gray-500">₹1,11,240</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="size-3 rounded-full bg-teal-accent"></div>
+<div>
+<p class="text-xs font-bold dark:text-white">Cash (30%)</p>
+<p class="text-[10px] text-gray-500">₹55,620</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="size-3 rounded-full bg-gray-300"></div>
+<div>
+<p class="text-xs font-bold dark:text-white">Card (10%)</p>
+<p class="text-[10px] text-gray-500">₹18,540</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Daily Breakdown Section -->
+<div class="mt-2 mb-8 bg-white dark:bg-gray-800 rounded-t-3xl shadow-lg border-t border-gray-200 dark:border-gray-700">
+<div class="px-6 pt-6 pb-2">
+<h3 class="text-[#121316] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Daily Breakdown</h3>
+</div>
+<div class="flex flex-col">
+<!-- List Item 1 -->
+<div class="flex items-center gap-4 px-6 py-4 justify-between border-b border-gray-100 dark:border-gray-700">
+<div class="flex flex-col">
+<p class="text-[#121316] dark:text-white text-base font-semibold leading-normal">12 Oct 2023</p>
+<p class="text-gray-500 text-xs font-medium">14 Transactions</p>
+</div>
+<div class="text-right">
+<p class="text-primary text-base font-bold leading-normal">₹5,400</p>
+<span class="material-symbols-outlined text-gray-300 text-sm">chevron_right</span>
+</div>
+</div>
+<!-- List Item 2 -->
+<div class="flex items-center gap-4 px-6 py-4 justify-between border-b border-gray-100 dark:border-gray-700">
+<div class="flex flex-col">
+<p class="text-[#121316] dark:text-white text-base font-semibold leading-normal">11 Oct 2023</p>
+<p class="text-gray-500 text-xs font-medium">11 Transactions</p>
+</div>
+<div class="text-right">
+<p class="text-primary text-base font-bold leading-normal">₹4,200</p>
+<span class="material-symbols-outlined text-gray-300 text-sm">chevron_right</span>
+</div>
+</div>
+<!-- List Item 3 -->
+<div class="flex items-center gap-4 px-6 py-4 justify-between border-b border-gray-100 dark:border-gray-700">
+<div class="flex flex-col">
+<p class="text-[#121316] dark:text-white text-base font-semibold leading-normal">10 Oct 2023</p>
+<p class="text-gray-500 text-xs font-medium">22 Transactions</p>
+</div>
+<div class="text-right">
+<p class="text-primary text-base font-bold leading-normal">₹8,950</p>
+<span class="material-symbols-outlined text-gray-300 text-sm">chevron_right</span>
+</div>
+</div>
+<!-- List Item 4 -->
+<div class="flex items-center gap-4 px-6 py-4 justify-between border-b border-gray-100 dark:border-gray-700">
+<div class="flex flex-col">
+<p class="text-[#121316] dark:text-white text-base font-semibold leading-normal">09 Oct 2023</p>
+<p class="text-gray-500 text-xs font-medium">9 Transactions</p>
+</div>
+<div class="text-right">
+<p class="text-primary text-base font-bold leading-normal">₹3,100</p>
+<span class="material-symbols-outlined text-gray-300 text-sm">chevron_right</span>
+</div>
+</div>
+<div class="p-6 text-center">
+<button class="text-primary text-sm font-bold bg-primary/10 px-6 py-2 rounded-full hover:bg-primary/20 transition-colors">
+                        View More Days
+                    </button>
+</div>
+</div>
+</div>
+<!-- Navigation Bottom Bar (Typical for mobile apps) -->
+<div class="sticky bottom-0 z-10 flex bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 px-6 py-3 justify-between items-center">
+<div class="flex flex-col items-center gap-1 opacity-50">
+<span class="material-symbols-outlined text-lg">home</span>
+<span class="text-[10px] font-bold">Home</span>
+</div>
+<div class="flex flex-col items-center gap-1 opacity-50">
+<span class="material-symbols-outlined text-lg">group</span>
+<span class="text-[10px] font-bold">Customers</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-lg">analytics</span>
+<span class="text-[10px] font-bold">Reports</span>
+</div>
+<div class="flex flex-col items-center gap-1 opacity-50">
+<span class="material-symbols-outlined text-lg">settings</span>
+<span class="text-[10px] font-bold">Settings</span>
+</div>
+</div>
+</div>
+</body></html>

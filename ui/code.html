@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CablePro Customer Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#404fb5",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#14151e",
+                        "accent-teal": "#0d9488",
+                        "accent-green": "#16a34a",
+                        "accent-orange": "#ea580c"
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#121316] dark:text-white min-h-screen pb-24">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-10 flex items-center bg-white dark:bg-background-dark p-4 border-b border-gray-100 dark:border-gray-800 justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined cursor-pointer">arrow_back_ios</span>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Customer Details</h2>
+</div>
+<div class="flex items-center justify-end">
+<p class="text-primary text-base font-bold leading-normal tracking-[0.015em] cursor-pointer">Edit</p>
+</div>
+</div>
+<div class="max-w-[480px] mx-auto">
+<!-- Profile Header -->
+<div class="flex p-6 bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800">
+<div class="flex w-full flex-col gap-6 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-[72px] w-[72px] border-2 border-primary/10" data-alt="Professional portrait of customer Rajesh Kumar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDAvRTGZ8-u93ltDNsxFlPIvh_VkWzSvE_a_HdywIwjnrePYqha8bgg6YcDF46sq1PHIbmlvHxLuth7o_8_SK9MfeUZhEwx8uofbXw2L0pFdL8cJXrX7L0H57V6d-f0oZJfFGZyvHM9PcOBU981CuoQ4M6W8RATJi1hrP7OmXBsgv-pL97EnM24JvQAHNUqRhTCRTCzYasBD-qitwxAQzknf42G4PAWmrRFJVbMebNTRHO-ZbHYQLeeiLcNx09Ph9jueqOC3R0dIogk");'>
+</div>
+<div class="absolute bottom-0 right-0 h-4 w-4 bg-accent-green border-2 border-white rounded-full"></div>
+</div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-[22px] font-bold leading-tight tracking-[-0.015em] text-center">Rajesh Kumar</p>
+<div class="mt-1 px-3 py-0.5 bg-accent-green/10 text-accent-green rounded-full text-xs font-bold uppercase tracking-wider">Active</div>
+<p class="text-[#6a6d81] dark:text-gray-400 text-sm font-normal mt-1">Customer ID: CP-9021</p>
+</div>
+</div>
+<!-- Quick Actions -->
+<div class="flex w-full gap-3">
+<button class="flex items-center justify-center gap-2 rounded-xl h-12 px-4 bg-accent-green text-white text-sm font-bold flex-1 shadow-sm active:scale-95 transition-transform">
+<span class="material-symbols-outlined">call</span>
+<span>Call</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-xl h-12 px-4 bg-accent-teal text-white text-sm font-bold flex-1 shadow-sm active:scale-95 transition-transform">
+<span class="material-symbols-outlined">chat</span>
+<span>Chat</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Payment Summary Card (Orange Focus) -->
+<div class="p-4">
+<div class="bg-white dark:bg-gray-900 rounded-xl p-5 shadow-sm border-l-4 border-accent-orange">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-[#6a6d81] dark:text-gray-400 text-sm font-medium uppercase tracking-wider">Outstanding Balance</p>
+<p class="text-accent-orange text-3xl font-bold mt-1">₹500</p>
+</div>
+<div class="bg-accent-orange/10 p-2 rounded-lg text-accent-orange">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+</div>
+</div>
+<div class="mt-4 pt-4 border-t border-gray-50 dark:border-gray-800 flex justify-between text-sm">
+<span class="text-[#6a6d81] dark:text-gray-400">Last payment: 12 Oct</span>
+<span class="font-bold text-primary">View Ledger</span>
+</div>
+</div>
+</div>
+<!-- Subscription Details Section -->
+<div>
+<h3 class="text-lg font-bold leading-tight px-4 pb-2 pt-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">settings_input_component</span>
+                Subscription Details
+            </h3>
+<div class="bg-white dark:bg-gray-900 mx-4 rounded-xl shadow-sm overflow-hidden">
+<div class="flex items-center gap-4 px-4 py-4 border-b border-gray-50 dark:border-gray-800">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">tv_gen</span>
+</div>
+<div class="flex flex-col">
+<p class="font-medium">9876543210</p>
+<p class="text-[#6a6d81] dark:text-gray-400 text-xs">STB Number</p>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 py-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">package_2</span>
+</div>
+<div class="flex flex-col">
+<p class="font-medium">Ultra HD Gold Pack</p>
+<p class="text-[#6a6d81] dark:text-gray-400 text-xs">Current Plan</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Personal Information Section -->
+<div>
+<h3 class="text-lg font-bold leading-tight px-4 pb-2 pt-6">Personal Information</h3>
+<div class="bg-white dark:bg-gray-900 mx-4 rounded-xl shadow-sm overflow-hidden">
+<div class="flex items-center gap-4 px-4 py-4 border-b border-gray-50 dark:border-gray-800">
+<div class="text-gray-500 flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800 shrink-0 size-10">
+<span class="material-symbols-outlined">phone_iphone</span>
+</div>
+<div class="flex flex-col">
+<p class="font-medium">+91 98765 43210</p>
+<p class="text-[#6a6d81] dark:text-gray-400 text-xs">Mobile Number</p>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 py-4">
+<div class="text-gray-500 flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800 shrink-0 size-10">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div class="flex flex-col">
+<p class="font-medium">123, Maple Street, Green View Layout</p>
+<p class="text-[#6a6d81] dark:text-gray-400 text-xs">Installation Address</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Payments Table -->
+<div>
+<div class="flex justify-between items-center px-4 pb-2 pt-8">
+<h3 class="text-lg font-bold leading-tight">Recent Payments</h3>
+<span class="text-primary text-sm font-semibold">See All</span>
+</div>
+<div class="bg-white dark:bg-gray-900 mx-4 rounded-xl shadow-sm overflow-hidden mb-6">
+<table class="w-full text-sm">
+<thead>
+<tr class="bg-gray-50 dark:bg-gray-800/50 text-[#6a6d81] dark:text-gray-400">
+<th class="px-4 py-3 text-left font-semibold">Date</th>
+<th class="px-4 py-3 text-left font-semibold">Method</th>
+<th class="px-4 py-3 text-right font-semibold">Amount</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-50 dark:divide-gray-800">
+<tr>
+<td class="px-4 py-4">Oct 12, 2023</td>
+<td class="px-4 py-4">UPI</td>
+<td class="px-4 py-4 text-right font-bold text-accent-green">₹450</td>
+</tr>
+<tr>
+<td class="px-4 py-4">Sep 10, 2023</td>
+<td class="px-4 py-4">Cash</td>
+<td class="px-4 py-4 text-right font-bold text-accent-green">₹450</td>
+</tr>
+<tr>
+<td class="px-4 py-4">Aug 08, 2023</td>
+<td class="px-4 py-4">Credit Card</td>
+<td class="px-4 py-4 text-right font-bold text-accent-green">₹450</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- Teal FAB: Record Payment -->
+<button class="fixed bottom-6 right-6 flex items-center gap-3 bg-accent-teal hover:bg-teal-700 text-white rounded-full py-4 px-6 shadow-xl active:scale-95 transition-all z-20">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-bold tracking-wide uppercase text-sm">Record Payment</span>
+</button>
+</body></html>

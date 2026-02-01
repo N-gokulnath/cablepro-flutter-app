@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CablePro Login</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts Inter -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#404fb5",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#14151e",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(180deg, #e8eaf6 0%, #ffffff 100%);
+        }
+        .dark .gradient-bg {
+            background: linear-gradient(180deg, #1a1c2e 0%, #14151e 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-screen w-full flex-col gradient-bg dark:bg-none overflow-x-hidden">
+<!-- Top App Bar (Optional context) -->
+<div class="flex items-center p-4 justify-between">
+<span class="material-symbols-outlined text-[#121316] dark:text-white cursor-pointer">chevron_left</span>
+<h2 class="text-[#121316] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Login</h2>
+<div class="w-6"></div> <!-- Spacer for balance -->
+</div>
+<div class="flex-1 flex flex-col justify-center px-6 max-w-[480px] mx-auto w-full">
+<!-- Branding Section -->
+<div class="flex flex-col items-center mb-10">
+<!-- Logo -->
+<div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center shadow-lg mb-4">
+<span class="material-symbols-outlined text-white text-5xl">settings_input_component</span>
+</div>
+<h1 class="text-primary tracking-tight text-[32px] font-bold leading-tight text-center">CablePro</h1>
+<p class="text-[#6a6d81] dark:text-gray-400 text-sm font-medium leading-normal text-center">Management Simplified</p>
+</div>
+<!-- Login Form -->
+<div class="space-y-4">
+<!-- Username -->
+<div class="flex flex-col w-full">
+<p class="text-[#121316] dark:text-white text-sm font-medium leading-normal pb-2">Username</p>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-[#6a6d81]">person</span>
+<input class="form-input flex w-full rounded-lg text-[#121316] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dddee3] dark:border-gray-700 bg-white dark:bg-gray-800 h-14 placeholder:text-[#6a6d81] pl-12 pr-4 text-base font-normal" placeholder="Enter your username" type="text"/>
+</div>
+</div>
+<!-- Password -->
+<div class="flex flex-col w-full">
+<p class="text-[#121316] dark:text-white text-sm font-medium leading-normal pb-2">Password</p>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-[#6a6d81]">lock</span>
+<input class="form-input flex w-full rounded-lg text-[#121316] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dddee3] dark:border-gray-700 bg-white dark:bg-gray-800 h-14 placeholder:text-[#6a6d81] pl-12 pr-12 text-base font-normal" placeholder="••••••••" type="password"/>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-[#6a6d81] cursor-pointer">visibility</span>
+</div>
+</div>
+<!-- Remember Me & Forgot Password -->
+<div class="flex items-center justify-between py-2">
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="w-5 h-5 rounded border-[#dddee3] text-primary focus:ring-primary cursor-pointer" type="checkbox"/>
+<span class="text-sm text-[#121316] dark:text-gray-300">Remember me</span>
+</label>
+<a class="text-sm font-semibold text-primary hover:underline" href="#">Forgot Password?</a>
+</div>
+<!-- Login Button -->
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-lg shadow-lg flex items-center justify-center gap-2 transition-colors mt-4">
+                    LOGIN
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<!-- Biometric Login -->
+<div class="flex justify-center pt-4">
+<button class="flex items-center gap-2 text-[#6a6d81] hover:text-primary transition-colors py-2 px-4">
+<span class="material-symbols-outlined">fingerprint</span>
+<span class="text-sm font-medium">Login with Biometric</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<div class="mt-auto pb-8 px-4 text-center">
+<p class="text-[#6a6d81] text-xs font-normal">v1.0.4 | © 2023 CablePro Systems Ltd.</p>
+</div>
+</div>
+</body></html>

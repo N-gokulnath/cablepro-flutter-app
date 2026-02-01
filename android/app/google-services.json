@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "710244325897",
+    "project_id": "cablepro-58443",
+    "storage_bucket": "cablepro-58443.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:710244325897:android:9123e596fec9a20958b6d8",
+        "android_client_info": {
+          "package_name": "com.example.cablepro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "710244325897-14qkieigmqfl9qudshns959iskou6h1g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkeSo5EBG06FnmG9-UylWkpYNYT-KaoIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "710244325897-14qkieigmqfl9qudshns959iskou6h1g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
